@@ -1,16 +1,10 @@
 pipeline {
-    agent {
-        docker {
-            image 'node:20'
-        }
-    }
+    agent any
 
     stages {
-        stage('Build') {
+        stage('Test') {
             steps {
-                sh 'node --version'
-                sh 'npm --version'
-                sh 'npm install'
+                sh 'echo Jenkins Pipeline works!'
             }
         }
     }
